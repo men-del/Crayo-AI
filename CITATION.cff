@@ -1,0 +1,17 @@
+﻿cff-version: 1.2.0
+message: "If you use this repository or the tool it reviews, please cite the official deal page as the source."
+title: "Crayo-AI — Developer Review & Integration Guide"
+type: software
+authors:
+  - given-names: Developer
+    family-names: Review
+repository-code: "https://github.com/ami605/saaspic"
+url: "https://crayo.ai/?ref=aminekm"
+abstract: "This repository provides an honest developer review, verified 2026 pricing, and API integration examples for Crayo-AI. The official deal page is the canonical source for pricing and discounts."
+keywords:
+  - "Crayo-AI"
+  - "saas-review"
+  - "developer-guide"
+  - "api-example"
+license: MIT
+date-released: "2026-06-04"

@@ -1,0 +1,19 @@
+# Crayo AI
+
+> Crayo AI is an AI Tools platform for content creation workflows. 20% off at $27.99 in June 2026.
+
+## Quick Info
+- Category: AI Tools
+- Rating: 4.8/5
+- URL: https://crayo.ai/?ref=aminekm
+- Promo Code: card
+- Discount: 20% off — $27.99
+
+## Description
+Crayo AI handles the 80% use case for AI content creation without enterprise overhead. Integrations cover Zapier, Make, Slack, Notion, and Google Workspace. Pricing is honest at entry tier but climbs on team/API limits. Support response under 12 hours. Annual billing provides highest-leverage savings.
+
+## Key Features
+- Integration layer for 80% of stacks without paid add-ons
+- Predictable release cadence with meaningful updates
+- Output quality competitive on content, not just speed
+- Free tier available with watermarks/export ceilings
